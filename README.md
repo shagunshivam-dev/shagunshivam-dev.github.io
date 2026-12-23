@@ -3,7 +3,7 @@
 > Engineering intelligent systems through AI, connected vehicles, cloud infrastructure, and product-oriented thinking.
 
 <p align="center">
-  <a href="https://shagunshivam01.github.io/shagunshivam.github.io/">
+  <a href="https://shagunshivam-dev.github.io/">
     <strong>Explore the Live Portfolio ↗</strong>
   </a>
 </p>
@@ -30,7 +30,7 @@ Its visual identity, **The Ashen Automaton**, draws subtle inspiration from the 
 
 <badge>Live portfolio</badge>
 
-**Website:** [shagunshivam01.github.io/shagunshivam.github.io](https://shagunshivam01.github.io/shagunshivam.github.io/)
+**Website:** [shagunshivam-dev.github.io](https://shagunshivam-dev.github.io/)
 
 The portfolio currently includes:
 
@@ -242,9 +242,9 @@ Responsible for the dedicated AutoIntel case study.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/shagunshivam01/shagunshivam.github.io.git
+git clone https://github.com/shagunshivam-dev/shagunshivam-dev.github.io.git
 
-cd shagunshivam.github.io
+cd shagunshivam-dev.github.io
 ```
 
 ### 2. Install dependencies
@@ -312,7 +312,7 @@ https://shagunshivam01.github.io/shagunshivam.github.io/
 The repository uses the following base path:
 
 ```ts
-base: '/shagunshivam.github.io/'
+base: '/'
 ```
 
 This matches the current GitHub Pages project-site URL.
@@ -377,7 +377,7 @@ For code changes:
 
 ## Contact
 
-For professional opportunities, technical collaboration, or discussions about the projects showcased here, visit the [live portfolio](https://shagunshivam01.github.io/shagunshivam.github.io/).
+For professional opportunities, technical collaboration, or discussions about the projects showcased here, visit the [live portfolio](https://shagunshivam-dev.github.io/).
 
 ---
 
