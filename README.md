@@ -305,7 +305,7 @@ The portfolio is hosted through GitHub Pages.
 
 **Live URL:**
 
-https://shagunshivam01.github.io/shagunshivam.github.io/
+https://shagunshivam-dev.github.io/
 
 ### Vite Configuration
 
