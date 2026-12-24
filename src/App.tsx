@@ -15,14 +15,17 @@ export default function App() {
   const [videoOpen, setVideoOpen] = useState(false)
 
   return (
-    <div className="site-shell">
+    <div className="site-shell" id="top">
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
       <div className="grain" />
 
       <Header />
 
-      <main id="top">
+      <main id="main-content">
         <Hero onWatchVideo={() => setVideoOpen(true)} />
 
         <SystemSnapshot />

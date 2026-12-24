@@ -5,13 +5,23 @@ export default function About() {
     <section id="about" className="about section-wrap section-block">
       <div className="about-portrait">
         <div className="portrait-frame">
-          <img
-            src={`${import.meta.env.BASE_URL}assets/images/profile.jpg`}
-            alt="Portrait of Shagun Shivam"
-            onError={(e) => {
-              e.currentTarget.style.display = 'none'
-            }}
-          />
+          <picture>
+            <source
+              srcSet={`${import.meta.env.BASE_URL}assets/images/profile.webp`}
+              type="image/webp"
+            />
+            <img
+              src={`${import.meta.env.BASE_URL}assets/images/profile.jpg`}
+              alt="Portrait of Shagun Shivam"
+              width="1163"
+              height="1242"
+              loading="lazy"
+              decoding="async"
+              onError={(e) => {
+                e.currentTarget.style.display = 'none'
+              }}
+            />
+          </picture>
           <span className="portrait-fallback">SS</span>
           <span className="portrait-caption">
             THE BUILDER BEHIND THE SYSTEMS

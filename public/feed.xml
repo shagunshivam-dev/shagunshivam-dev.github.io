@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Shagun Shivam — Portfolio Updates</title>
+    <link>https://shagunshivam-dev.github.io/</link>
+    <description>Engineering updates and project case studies from Shagun Shivam.</description>
+    <language>en-us</language>
+    <item>
+      <title>AutoIntel — Connected Vehicle Analytics Platform</title>
+      <link>https://shagunshivam-dev.github.io/autointel.html</link>
+      <guid>https://shagunshivam-dev.github.io/autointel.html</guid>
+      <description>A case study covering connected-vehicle telemetry, cloud data pipelines, fleet analytics and engineering delivery.</description>
+    </item>
+  </channel>
+</rss>

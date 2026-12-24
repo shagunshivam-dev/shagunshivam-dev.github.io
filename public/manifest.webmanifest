@@ -1,0 +1,17 @@
+{
+  "name": "Shagun Shivam — Portfolio",
+  "short_name": "Shagun Shivam",
+  "description": "Portfolio of Shagun Shivam, engineering intelligent systems.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#151719",
+  "theme_color": "#151719",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

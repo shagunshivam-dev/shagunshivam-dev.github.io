@@ -1,8 +1,15 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowUpRight, Menu, X } from 'lucide-react'
 
 export default function Header() {
   const [mobileOpen, setMobileOpen] = useState(false)
+  useEffect(() => {
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMobileOpen(false)
+    }
+    window.addEventListener('keydown', closeOnEscape)
+    return () => window.removeEventListener('keydown', closeOnEscape)
+  }, [])
   const nav = [
     {
       label: 'Projects',
@@ -27,7 +34,11 @@ export default function Header() {
         </span>
       </a>
 
-      <nav className={mobileOpen ? 'nav nav-open' : 'nav'}>
+      <nav
+        id="primary-navigation"
+        className={mobileOpen ? 'nav nav-open' : 'nav'}
+        aria-label="Primary navigation"
+      >
         {nav.map((item) => (
           <a
             key={item.label}
@@ -52,6 +63,7 @@ export default function Header() {
         onClick={() => setMobileOpen(!mobileOpen)}
         aria-label="Toggle navigation"
         aria-expanded={mobileOpen}
+        aria-controls="primary-navigation"
       >
         {mobileOpen ? <X /> : <Menu />}
       </button>

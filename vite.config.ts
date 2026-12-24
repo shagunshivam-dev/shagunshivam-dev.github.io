@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(process.cwd(), 'index.html'),
         autointel: resolve(process.cwd(), 'autointel.html'),
+        notFound: resolve(process.cwd(), '404.html'),
       },
     },
   },
